@@ -11,5 +11,10 @@ Jogo de adivinhação desenvolvido em Python para execução via terminal, criad
 1. Certifique-se de ter o **Python 3** instalado na máquina.
 2. Clone o repositório e acesse a pasta:
    ```bash
-   git clone [https://github.com/LuisGPaiva/guessing-game.git](https://github.com/LuisGPaiva/guessing-game.git)
-   cd guessing-game
+   git clone [https://github.com/LuisGPaiva/GuessingGame.git](https://github.com/LuisGPaiva/GuessingGame.git)
+   cd GuessingGame
+   ```
+3. Execute o script principal:
+   ```bash
+   python adivinhacao.py
+   ```
